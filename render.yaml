@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: universal-converter-backend
+    env: docker
+    plan: free
+    dockerContext: ./backend
+    dockerfilePath: ./backend/Dockerfile
+    envVars:
+      - key: PORT
+        value: 8080
