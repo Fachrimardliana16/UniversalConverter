@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+.env
+.next/
+dist/
+build/
+backend/uploads/*
+!backend/uploads/.gitkeep
+dev.db
+*.sqlite
+*.sqlite3
+*.log
